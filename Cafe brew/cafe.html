@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        nav{
+            display: flex;
+            justify-content: space-between;
+        }
+        .brand{
+            height: 80px;
+            width: 80px;
+        }
+        .navbar-brand{
+            text-decoration: none;
+            color:burlywood;
+            font-size:25px;
+            font-weight: 900;
+            position: relative;
+            top:-10px;
+        }
+        .nav-item{
+            display: inline;
+            margin-left: 20px;
+        }
+        .nav-link{
+            text-decoration: none;
+            color:burlywood;
+            font-weight: 900;
+        }
+        .navbar-nav{
+            margin-top: 30px;
+        }
+        .navbar-text{
+            position: absolute;
+            top:35px;
+            width: 200px;
+        }
+        .hero>img{
+            width: 1260px;
+            height: 600px;
+        }
+        body{
+            overflow-x: hidden;
+        }
+        .card{
+            width:200px;
+            border:1px solid lightgray;
+            padding:15px;
+        }
+        .card-footer{
+            
+            button{
+                background-color: transparent;
+                border:2px solid burlywood;
+                padding:10px;
+                border-radius: 10px;
+            }
+            
+        }
+        .fa-heart{
+            color:burlywood;
+             }
+        .card-body>p{
+            text-align: justify;
+        }
+        .card-img{
+            width: 180px;
+            height: 160px;
+        }
+        .menu{
+            display: flex;
+            justify-content: space-around;
+        }
+        .bs{
+            margin-left: 500px;
+        }
+        footer{
+            background-color: black;
+            color:burlywood;
+            padding:10px;
+            margin: 0px;
+            display: flex;
+            justify-content: flex-end;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="" class="navbar-brand">
+            <img class="brand" src="https://brewtopia-bceln.web.app/Images/icon.png" alt="">
+            <span class="navbar-text">   Cafe Brew</span> 
+        </a>
+
+        <ul class="navbar-nav">
+            <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#bestsellerss" class="nav-link">Menu</a></li>
+            <li class="nav-item"><a href="" class="nav-link">Gallery</a></li>
+            <li class="nav-item"><a href="" class="nav-link">Contact</a></li>
+        </ul>
+
+
+
+    </nav>
+    <div class="hero">
+        <img src="cafe.jpg" alt="">
+    </div>
+    <section id="bestsellerss">
+
+        <h1 class="bs">Our Best Sellers</h1>
+        <div class="menu">
+               <div class="card">
+            <div class="card-header">
+                <img src="1.png" alt="" class="card-img">
+                <h3>Espresso</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit perferendis officia nesciunt adipisci ad cum aperiam a totam ab, ipsa culpa tenetur iste delectus corrupti nam commodi labore asperiores odit?
+
+                </p>
+            </div>
+            <div class="card-footer">
+                <button>Treat yourself <i class="fa fa-heart"></i> </button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <img src="2.png" alt="" class="card-img">
+                <h3>Latte</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit perferendis officia nesciunt adipisci ad cum aperiam a totam ab, ipsa culpa tenetur iste delectus corrupti nam commodi labore asperiores odit?
+
+                </p>
+            </div>
+            <div class="card-footer">
+                <button>Treat yourself <i class="fa fa-heart"></i> </button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <img src="3.png" alt="" class="card-img">
+                <h3>Capacchino</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit perferendis officia nesciunt adipisci ad cum aperiam a totam ab, ipsa culpa tenetur iste delectus corrupti nam commodi labore asperiores odit?
+
+                </p>
+            </div>
+            <div class="card-footer">
+                <button>Treat yourself <i class="fa fa-heart"></i> </button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-header">
+                <img src="4.png" alt="" class="card-img">
+                <h3>Iced Coffee</h3>
+            </div>
+            <div class="card-body">
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit perferendis officia nesciunt adipisci ad cum aperiam a totam ab, ipsa culpa tenetur iste delectus corrupti nam commodi labore asperiores odit?
+
+                </p>
+            </div>
+            <div class="card-footer">
+                <button>Treat yourself <i class="fa fa-heart"></i> </button>
+            </div>
+        </div>
+        </div>
+    </section>
+    
+
+    <footer>
+        <div>
+            <p>
+                &copy; All credits and copyrights reserved to Cafe Brew 2026
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
