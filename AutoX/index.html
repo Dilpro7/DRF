@@ -66,7 +66,7 @@
                                 <div class="accordion-body">
                                     <p>4.0 L V8 · 620 hp</p>
                                     <p>Rear-wheel drive</p>
-                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking" onclick="chooseCar('Veloce GT')">Book a test drive</button>
+                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking">Book a test drive</button>
                                 </div>
                             </div>
                         </div>
@@ -88,7 +88,7 @@
                                 <div class="accordion-body">
                                     <p>3.0 L diesel · 320 hp</p>
                                     <p>Four-wheel drive</p>
-                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking" onclick="chooseCar('Summit X')">Book a test drive</button>
+                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking">Book a test drive</button>
                                 </div>
                             </div>
                         </div>
@@ -110,7 +110,7 @@
                                 <div class="accordion-body">
                                     <p>Dual electric motors · 410 hp</p>
                                     <p>All-wheel drive</p>
-                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking" onclick="chooseCar('Ion S')">Book a test drive</button>
+                                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#booking">Book a test drive</button>
                                 </div>
                             </div>
                         </div>
@@ -124,13 +124,12 @@
                 <div class="col-md-6">
                     <h2>Contact Us</h2>
                     <p>Practice form only. Please use sample details.</p>
-                    <form onsubmit="sendMessage(event)">
+                    <form>
                         <label for="email">Email</label>
                         <input type="email" id="email" class="form-control mb-3" required>
                         <label for="message">Message</label>
                         <textarea id="message" class="form-control mb-3" required></textarea>
-                        <button class="btn btn-danger">Submit</button>
-                        <p id="reply" role="status"></p>
+                        <button type="reset" class="btn btn-danger">Clear form</button>
                     </form>
                 </div>
             </div>
@@ -149,25 +148,25 @@
                     <h3 id="bookingTitle">Book a test drive</h3>
                     <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
-                <form class="modal-body" onsubmit="bookDrive(event)">
+                <form class="modal-body">
                     <label for="driver">Name</label>
                     <input class="form-control mb-3" id="driver" required>
                     <label for="model">Car model</label>
-                    <select class="form-select mb-3" id="model">
+                    <select class="form-select mb-3" id="model" required>
+                        <option value="">Select a car</option>
                         <option>Veloce GT</option>
                         <option>Summit X</option>
                         <option>Ion S</option>
                     </select>
                     <label for="date">Preferred date</label>
                     <input class="form-control mb-3" type="date" id="date" required>
-                    <button class="btn btn-danger">Preview booking</button>
-                    <p id="result" class="mt-3" role="status">Demo only. No appointment will be made.</p>
+                    <p>Demo only. No appointment will be made.</p>
+                    <button type="reset" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
                 </form>
             </div>
         </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
 </body>
 </html>
